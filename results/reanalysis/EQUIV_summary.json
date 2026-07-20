@@ -1,0 +1,36 @@
+{
+  "unit_of_analysis": "paired dataset-level mean accuracy (15 datasets)",
+  "difference_definition": "Dense-GAM minus Exact-GAM",
+  "n_datasets": 15,
+  "mean_difference": -0.00029623160674809116,
+  "sample_sd": 0.005256863447270625,
+  "bootstrap_95_ci": [
+    -0.0029927087781499236,
+    0.0021158449569719435
+  ],
+  "t_90_ci": [
+    -0.0026868865733203186,
+    0.0020944233598241364
+  ],
+  "wilcoxon_statistic": 46.0,
+  "wilcoxon_p": 0.683239071626591,
+  "bootstrap_seed": 20260719,
+  "bootstrap_resamples": 200000,
+  "tost_sensitivity": [
+    {
+      "margin": 0.005,
+      "p_lower": 0.001893104378564825,
+      "p_upper": 0.0007977502138103633,
+      "p_tost": 0.001893104378564825,
+      "equivalent_at_alpha_0_05": true
+    },
+    {
+      "margin": 0.01,
+      "p_lower": 2.4704890263516077e-06,
+      "p_upper": 1.2644494522919076e-06,
+      "p_tost": 2.4704890263516077e-06,
+      "equivalent_at_alpha_0_05": true
+    }
+  ],
+  "interpretation_note": "The margins are post-hoc sensitivity thresholds, not prospectively registered margins. Algebraic equivalence remains a property of the matched operator inputs, whereas this analysis concerns observed accuracy."
+}

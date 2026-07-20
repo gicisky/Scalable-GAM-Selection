@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "expected_formal_units": 25,
+    "successful": 25,
+    "failed": 0,
+    "duplicate_units": 0,
+    "missing_units": 0,
+    "unexpected_units": 0,
+    "invalid_subsets": 0,
+    "index_errors": 0,
+    "metadata_errors": 0,
+    "nonfinite_rows": 0,
+    "audit_passed": true
+  },
+  "details": {
+    "failed": [],
+    "duplicates": [],
+    "missing": [],
+    "unexpected": [],
+    "invalid_subsets": [],
+    "index_errors": [],
+    "metadata_errors": [],
+    "nonfinite_rows": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "expected_formal_units": 125,
+    "successful": 125,
+    "failed": 0,
+    "duplicate_units": 0,
+    "missing_units": 0,
+    "unexpected_units": 0,
+    "pool_hash_mismatches": 0,
+    "invalid_subset_sizes": 0,
+    "index_map_errors": 0,
+    "metadata_errors": 0,
+    "nonfinite_rows": 0,
+    "forbidden_datasets": [],
+    "status_counts": {
+      "ok": 125
+    },
+    "audit_passed": true
+  },
+  "missing": [],
+  "duplicates": [],
+  "unexpected": [],
+  "pool_mismatches": [],
+  "invalid_size_lines": [],
+  "index_error_lines": [],
+  "metadata_errors_detail": [],
+  "nonfinite_lines": []
+}

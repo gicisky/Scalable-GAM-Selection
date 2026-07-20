@@ -1,0 +1,10 @@
+{
+  "protocol": "MEL-Native full feature space; variable-length subset",
+  "datasets": 5,
+  "accuracy_macro_mean": 0.8280799755799755,
+  "macro_f1_macro_mean": 0.7997148335635785,
+  "balanced_accuracy_macro_mean": 0.7971932108811904,
+  "selected_features_dataset_mean": 1025.4266666666667,
+  "selector_time_dataset_mean_s": 21.06608276609351,
+  "ranking_note": "Not included in the fixed-K ranking."
+}

@@ -1,0 +1,17 @@
+perturbation,method,n_datasets,macro_jaccard,macro_kuncheva
+same_fold_different_seed,DenseVector-MainGA,15,0.1769989497217903,0.2753094145039145
+same_fold_different_seed,ElasticNet,15,0.6929769837572175,0.7681477690634203
+same_fold_different_seed,LASSO,15,0.43846944461598686,0.5554362658499532
+same_fold_different_seed,LinearSVM-L1,15,0.7906324138433416,0.8734289014923788
+same_fold_different_seed,MI-TopK,15,0.37522272123165445,0.514472616190217
+same_fold_different_seed,RandomForest,15,0.2132124086997616,0.32145513811790216
+same_fold_different_seed,ReliefF,15,0.4384825801433074,0.583024308510096
+same_fold_different_seed,mRMR,15,0.2974444458376535,0.4305337517187658
+same_seed_different_fold,DenseVector-MainGA,15,0.16110995396161334,0.252132685405877
+same_seed_different_fold,ElasticNet,15,0.6677891660097778,0.7425509489665839
+same_seed_different_fold,LASSO,15,0.3967950522534788,0.5059962291406513
+same_seed_different_fold,LinearSVM-L1,15,0.7782587787825677,0.864652263582635
+same_seed_different_fold,MI-TopK,15,0.34039911873088907,0.475148023636041
+same_seed_different_fold,RandomForest,15,0.20584349984425365,0.31091887588888795
+same_seed_different_fold,ReliefF,15,0.38978903427402833,0.5309002922266675
+same_seed_different_fold,mRMR,15,0.26292368712432246,0.38779888057616063

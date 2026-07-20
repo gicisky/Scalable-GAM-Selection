@@ -1,0 +1,14 @@
+{
+  "inputs": [
+    "run_0.jsonl"
+  ],
+  "group_fields": [
+    "dataset",
+    "method"
+  ],
+  "n_valid_rows": 600,
+  "n_groups": 120,
+  "detail_csv": "E8_cross_fold_stability_by_dataset_method.csv",
+  "macro_csv": "E8_cross_fold_stability_macro_by_method.csv",
+  "feature_frequency_csv": "E8_cross_fold_feature_frequency.csv"
+}

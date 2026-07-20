@@ -1,0 +1,71 @@
+{
+  "accuracy": {
+    "direction": "Dense-GAM minus GRACES",
+    "dataset_differences": {
+      "Arcene": 0.07500000000000007,
+      "DLBCL": 0.09444444444444444,
+      "Leukemia": 0.10317460317460314,
+      "Prostate": 0.0888888888888889,
+      "colon": -0.05170940170940175
+    },
+    "mean_difference": 0.06195970695970696,
+    "bootstrap_95_ci": [
+      0.004609279609279593,
+      0.09682539682539681
+    ],
+    "wins_ties_losses": [
+      4,
+      0,
+      1
+    ],
+    "cohen_dz": 0.9626766250760793,
+    "wilcoxon_exploratory_p": 0.125,
+    "caution": "Only five dataset-level pairs; do not overstate significance."
+  },
+  "macro_f1": {
+    "direction": "Dense-GAM minus GRACES",
+    "dataset_differences": {
+      "Arcene": 0.07567883287151878,
+      "DLBCL": 0.1211185352489701,
+      "Leukemia": 0.13573376772293178,
+      "Prostate": 0.0909159888211577,
+      "colon": -0.06169685978509498
+    },
+    "mean_difference": 0.07235005297589667,
+    "bootstrap_95_ci": [
+      0.005264404247833121,
+      0.1209241189529923
+    ],
+    "wins_ties_losses": [
+      4,
+      0,
+      1
+    ],
+    "cohen_dz": 0.9203282933486155,
+    "wilcoxon_exploratory_p": 0.125,
+    "caution": "Only five dataset-level pairs; do not overstate significance."
+  },
+  "balanced_accuracy": {
+    "direction": "Dense-GAM minus GRACES",
+    "dataset_differences": {
+      "Arcene": 0.07591343959630403,
+      "DLBCL": 0.10959595959595958,
+      "Leukemia": 0.1466666666666666,
+      "Prostate": 0.089090909090909,
+      "colon": -0.054166666666666585
+    },
+    "mean_difference": 0.07342006165663453,
+    "bootstrap_95_ci": [
+      0.0072373737373737645,
+      0.12363636363636357
+    ],
+    "wins_ties_losses": [
+      4,
+      0,
+      1
+    ],
+    "cohen_dz": 0.9639710717350838,
+    "wilcoxon_exploratory_p": 0.125,
+    "caution": "Only five dataset-level pairs; do not overstate significance."
+  }
+}

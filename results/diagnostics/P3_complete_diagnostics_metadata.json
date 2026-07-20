@@ -1,0 +1,36 @@
+{
+  "experiment": "P3_complete_fixed_query_diagnostics_v1",
+  "fixed_query_total": 9000,
+  "datasets": {
+    "Arcene": "arcene(200,10000).csv",
+    "Ovarian": "Ovarian(253,15154).csv",
+    "CrohnDisease": "CrohnDisease(127,22283).csv"
+  },
+  "folds": 5,
+  "queries_per_fold": 600,
+  "candidate_count": 400,
+  "context_size": 10,
+  "pool_size": 1000,
+  "lambda_red": 0.6,
+  "timing_repeats": 5,
+  "candidate_grid": [
+    50,
+    100,
+    200,
+    400,
+    800
+  ],
+  "scale_queries_per_fold_and_size": 120,
+  "seed": 42,
+  "mi_random_state": 42,
+  "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:07:20) [Clang 20.1.8 ]",
+  "numpy": "2.4.6",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "blas_thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  }
+}
