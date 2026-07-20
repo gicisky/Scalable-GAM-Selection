@@ -12,7 +12,7 @@
 ## Framework Overview
 
 <p align="center">
-  <img src="figures/paper/Figure_01.png" width="950" alt="Representation-aware Scalable-GAM operator">
+  <img src="figures/Graphical_Abstract_AUTHOR_REVIEW_REQUIRED_01.png" width="950" alt="Representation-aware Scalable-GAM operator">
 </p>
 
 <p align="center">
