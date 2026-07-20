@@ -11,9 +11,7 @@
 
 ## Framework Overview
 
-<p align="center">
-  <img src="configs/Graphical_Abstract_AUTHOR_REVIEW_REQUIRED_01.png" width="950" alt="Representation-aware Scalable-GAM operator">
-</p>
+
 
 <p align="center">
   <em>A unified graph-guided scoring abstraction with exact dense, pruned sparse, approximate LSH, and finite-budget execution paths.</em>
